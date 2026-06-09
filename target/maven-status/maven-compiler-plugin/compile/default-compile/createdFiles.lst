@@ -1,0 +1,3 @@
+auction\server\AuctionServer.class
+auction\client\AuctionClient.class
+auction\server\ClientHandler.class
